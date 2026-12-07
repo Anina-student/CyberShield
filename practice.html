@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice | CyberShield</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/practice.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="logo">🛡️ CyberShield</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="learn.html">Learn</a></li>
+            <li><a href="check.html">Check</a></li>
+            <li><a href="practice.html">Practice</a></li>
+            <li><a href="report.html">Report</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="practice-hero">
+    <span>TEST YOUR KNOWLEDGE</span>
+    <h1>Cyber Safety Quiz</h1>
+    <p>How well can you identify digital arrest scams?</p>
+</section>
+
+<main class="quiz-container">
+
+    <div class="quiz-card">
+
+        <div class="quiz-top">
+            <h2>Awareness Challenge</h2>
+            <span id="questionNumber">Question 1 of 8</span>
+        </div>
+
+        <div class="progress-track">
+            <div id="progressBar"></div>
+        </div>
+
+        <h3 id="question">Loading question...</h3>
+
+        <div id="options" class="options-container"></div>
+
+        <div id="feedback" class="feedback" aria-live="polite"></div>
+
+        <button id="submitBtn" class="quiz-btn">
+            Submit Answer
+        </button>
+
+        <button id="nextBtn" class="quiz-btn" hidden>
+            Next Question →
+        </button>
+
+        <div id="finalResult" class="final-result" aria-live="polite"></div>
+
+    </div>
+
+    <div class="quiz-tip">
+        <h3>💡 Remember</h3>
+        <p>Stay calm, verify information independently and never transfer money because of threats made over a call.</p>
+    </div>
+
+</main>
+
+<footer>
+    <h3>🛡️ CyberShield</h3>
+    <p>Building awareness. Creating a safer digital world.</p>
+    <p>Mini Project | Cybersecurity Awareness Platform</p>
+</footer>
+
+<script src="js/practice.js"></script>
+
+</body>
+</html>

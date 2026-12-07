@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Check a Message | CyberShield</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/check.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="logo">🛡️ CyberShield</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="learn.html">Learn</a></li>
+            <li><a href="check.html">Check</a></li>
+            <li><a href="practice.html">Practice</a></li>
+            <li><a href="report.html">Report</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="check-hero">
+    <span>MESSAGE SECURITY ANALYSIS</span>
+    <h1>Is This Message Suspicious?</h1>
+    <p>Identify potential warning signs before responding to suspicious messages.</p>
+</section>
+
+<main class="check-container">
+
+    <div class="check-card">
+
+        <div class="check-heading">
+            <span>🔍</span>
+            <h2>Message Checker</h2>
+            <p>Paste the suspicious message below.</p>
+        </div>
+
+        <label for="messageInput">Enter your message</label>
+
+        <textarea
+            id="messageInput"
+            placeholder="Example: You are involved in a criminal case. Transfer money immediately to avoid arrest..."
+        ></textarea>
+
+        <div class="check-buttons">
+            <button onclick="checkMessage()" class="analyze-btn">
+                Analyze Message →
+            </button>
+
+            <button onclick="clearMessage()" class="clear-btn">
+                Clear
+            </button>
+        </div>
+
+        <div id="result" class="result-box" aria-live="polite">
+            <p>Your analysis will appear here.</p>
+        </div>
+
+    </div>
+
+    <section class="checker-info">
+        <h2>What Does the Checker Look For?</h2>
+
+        <div class="info-grid">
+
+            <div class="info-card">
+                <span>⚠️</span>
+                <h3>Threats</h3>
+                <p>Threats of arrest or legal action used to create fear.</p>
+            </div>
+
+            <div class="info-card">
+                <span>💰</span>
+                <h3>Payment Demands</h3>
+                <p>Requests to transfer money to avoid an alleged arrest.</p>
+            </div>
+
+            <div class="info-card">
+                <span>⏰</span>
+                <h3>Urgency</h3>
+                <p>Pressure to act immediately without verifying information.</p>
+            </div>
+
+            <div class="info-card">
+                <span>🔒</span>
+                <h3>Secrecy</h3>
+                <p>Instructions to avoid contacting family or other people.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <div class="checker-warning">
+        <strong>Important:</strong>
+        This is a basic educational tool that identifies selected
+        suspicious phrases. It cannot verify whether a message is
+        genuine or fraudulent. Always verify independently.
+        Your message is analysed in your browser and is not uploaded
+        by this tool.
+    </div>
+
+</main>
+
+<footer>
+    <h3>🛡️ CyberShield</h3>
+    <p>Building awareness. Creating a safer digital world.</p>
+    <p>Mini Project | Cybersecurity Awareness Platform</p>
+</footer>
+
+<script src="js/check.js"></script>
+
+</body>
+</html>
+
+
