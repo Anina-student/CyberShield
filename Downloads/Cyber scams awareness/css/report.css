@@ -1,0 +1,305 @@
+
+.report-hero {
+    background: linear-gradient(120deg, #0b1935, #164c83);
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.report-hero span {
+    color: #55c8ff;
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.report-hero h1 {
+    font-size: 38px;
+    margin: 18px 0;
+}
+
+.report-hero p {
+    color: #d0def1;
+}
+
+.report-container {
+    padding: 55px 9%;
+}
+
+.helpline-card {
+    background: #0b1935;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    border-radius: 14px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+.helpline-icon {
+    font-size: 40px;
+}
+
+.helpline-card h2 {
+    margin: 12px 0;
+}
+
+.helpline-number {
+    color: #55c8ff;
+    font-size: 55px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.helpline-card p {
+    color: #d0def1;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.report-btn {
+    display: inline-block;
+    background: #55c8ff;
+    color: #092044;
+    padding: 13px 22px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.report-btn:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+.portal-section {
+    margin-top: 60px;
+}
+
+.portal-section h2,
+.report-steps h2,
+.evidence-section h2,
+.report-safety h2 {
+    text-align: center;
+    color: #123c70;
+    margin-bottom: 20px;
+}
+
+.portal-section > p {
+    text-align: center;
+    color: #687b94;
+    line-height: 1.8;
+    max-width: 700px;
+    margin: auto;
+}
+
+.portal-card {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    margin-top: 30px;
+    border: 1px solid #e0eaf5;
+}
+
+.portal-icon {
+    font-size: 50px;
+}
+
+.portal-card h3 {
+    color: #17365b;
+    margin-bottom: 10px;
+}
+
+.portal-card p {
+    color: #687b94;
+}
+
+.report-steps {
+    margin-top: 65px;
+}
+
+.report-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.report-step {
+    background: white;
+    border: 1px solid #e0eaf5;
+    border-radius: 10px;
+    padding: 25px;
+    transition: 0.3s;
+}
+
+.report-step:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.07);
+}
+
+.report-step span {
+    font-size: 27px;
+    font-weight: bold;
+    color: #1689c9;
+}
+
+.report-step h3 {
+    margin: 15px 0;
+    color: #17365b;
+}
+
+.report-step p {
+    color: #687b94;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.evidence-section {
+    margin-top: 60px;
+    background: #e3f3ff;
+    padding: 35px;
+    border-radius: 12px;
+}
+
+.evidence-section ul {
+    padding-left: 25px;
+    color: #24466c;
+    line-height: 2.2;
+}
+
+.report-safety {
+    margin-top: 60px;
+}
+
+.safety-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.safety-list p {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    color: #24466c;
+    border: 1px solid #e0eaf5;
+    line-height: 1.6;
+}
+
+.report-bottom {
+    margin-top: 60px;
+    padding: 45px 20px;
+    text-align: center;
+    background: #0b1935;
+    color: white;
+    border-radius: 12px;
+}
+
+.report-bottom h2 {
+    margin-bottom: 12px;
+}
+
+.report-bottom p {
+    color: #d0def1;
+}
+
+@media(max-width: 800px) {
+    .report-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 550px) {
+    .report-grid,
+    .safety-list {
+        grid-template-columns: 1fr;
+    }
+
+    .portal-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .report-hero h1 {
+        font-size: 29px;
+    }
+
+    .report-container {
+        padding: 35px 5%;
+    }
+}
+
+.sources-section {
+    margin-top: 60px;
+    padding: 35px;
+    background: #eaf5ff;
+    border-radius: 12px;
+}
+
+.sources-section h2 {
+    text-align: center;
+    color: #123c70;
+    margin-bottom: 15px;
+}
+
+.sources-section > p {
+    text-align: center;
+    color: #687b94;
+    line-height: 1.7;
+}
+
+.sources-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    margin-top: 30px;
+}
+
+.source-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #dce9f5;
+}
+
+.source-card h3 {
+    color: #17365b;
+    margin-bottom: 12px;
+}
+
+.source-card p {
+    color: #687b94;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.source-card a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #087dbb;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.source-card a:hover {
+    text-decoration: underline;
+}
+
+.source-note {
+    margin-top: 25px;
+    font-size: 13px;
+}
+
+@media(max-width: 600px) {
+    .sources-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .sources-section {
+        padding: 22px;
+    }
+}

@@ -1,0 +1,141 @@
+
+.learn-hero {
+    background: linear-gradient(120deg, #0b1935, #164c83);
+    color: white;
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.learn-hero span {
+    color: #55c8ff;
+    font-size: 13px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.learn-hero h1 {
+    font-size: 38px;
+    margin: 18px 0;
+}
+
+.learn-hero p {
+    color: #d0def1;
+}
+
+.learn-container {
+    padding: 55px 9%;
+}
+
+.learn-intro {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    line-height: 1.8;
+}
+
+.learn-intro h2 {
+    margin-bottom: 18px;
+    color: #123c70;
+}
+
+.learn-intro p {
+    color: #61738b;
+    margin-bottom: 12px;
+}
+
+.learn-heading {
+    text-align: center;
+    margin: 55px 0 30px;
+    color: #123c70;
+    font-size: 27px;
+}
+
+.steps-container,
+.warning-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.step-card,
+.warning-card {
+    background: white;
+    border: 1px solid #e0eaf5;
+    padding: 25px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.step-card:hover,
+.warning-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.step-card span {
+    color: #1689c9;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.step-card h3,
+.warning-card h3 {
+    margin: 15px 0;
+    color: #17365b;
+}
+
+.step-card p,
+.warning-card p {
+    color: #687b94;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.warning-card span {
+    font-size: 32px;
+}
+
+.protection {
+    background: #e3f3ff;
+    padding: 30px 40px;
+    border-radius: 12px;
+    line-height: 2.3;
+    color: #24466c;
+}
+
+.learn-quiz-link {
+    margin-top: 55px;
+    padding: 40px 20px;
+    background: #0b1935;
+    color: white;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.learn-quiz-link p {
+    color: #d0def1;
+    margin: 15px 0 25px;
+}
+
+@media(max-width: 850px) {
+    .steps-container,
+    .warning-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 550px) {
+    .steps-container,
+    .warning-container {
+        grid-template-columns: 1fr;
+    }
+
+    .learn-hero h1 {
+        font-size: 29px;
+    }
+
+    .learn-container {
+        padding: 35px 5%;
+    }
+}

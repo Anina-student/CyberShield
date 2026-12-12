@@ -1,0 +1,131 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Check a Message | CyberShield</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/check.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="logo">🛡️ CyberShield</div>
+        <ul class="nav-links">
+            <li><a href="index.html" data-i18n="home">Home</a></li>
+            <li><a href="learn.html" data-i18n="learn">Learn</a></li>
+            <li><a href="check.html" data-i18n="check">Check</a></li>
+            <li><a href="practice.html" data-i18n="practice">Practice</a></li>
+            <li><a href="report.html" data-i18n="report">Report</a></li>
+            <li>
+                <select id="languageSelector" aria-label="Select language">
+                    <option value="en">English</option>
+                    <option value="kn">ಕನ್ನಡ</option>
+                    <option value="hi">हिन्दी</option>
+                </select>
+            </li>
+        </ul>
+    </nav>
+</header>
+
+<section class="check-hero">
+    <span data-i18n="checkHeroLabel">MESSAGE SECURITY ANALYSIS</span>
+    <h1 data-i18n="checkHeroTitle">Is This Message Suspicious?</h1>
+    <p data-i18n="checkHeroDesc">Identify potential warning signs before responding to suspicious messages.</p>
+</section>
+
+<main class="check-container">
+
+    <div class="check-card">
+
+        <div class="check-heading">
+            <span>🔍</span>
+            <h2 data-i18n="checkerTitle">Message Checker</h2>
+            <p data-i18n="checkerDesc">Paste the suspicious message below.</p>
+        </div>
+
+        <label for="messageInput" data-i18n="messageLabel">Enter your message</label>
+
+        <textarea
+            id="messageInput"
+            data-i18n-placeholder="messagePlaceholder"
+            placeholder="Example: You are involved in a criminal case. Transfer money immediately to avoid arrest..."
+        ></textarea>
+
+        <div class="check-buttons">
+            <button onclick="checkMessage()" class="analyze-btn" data-i18n="analyzeBtn">
+                Analyze Message →
+            </button>
+
+            <button onclick="clearMessage()" class="clear-btn" data-i18n="clearBtn">
+                Clear
+            </button>
+        </div>
+
+        <div id="result" class="result-box" aria-live="polite">
+            <p data-i18n="resultPlaceholder">Your analysis will appear here.</p>
+        </div>
+
+    </div>
+
+    <section class="checker-info">
+        <h2 data-i18n="checkerInfoTitle">What Does the Checker Look For?</h2>
+
+        <div class="info-grid">
+
+            <div class="info-card">
+                <span>⚠️</span>
+                <h3 data-i18n="threatsTitle">Threats</h3>
+                <p data-i18n="threatsDesc">Threats of arrest or legal action used to create fear.</p>
+            </div>
+
+            <div class="info-card">
+                <span>💰</span>
+                <h3 data-i18n="paymentTitle">Payment Demands</h3>
+                <p data-i18n="paymentDesc">Requests to transfer money to avoid an alleged arrest.</p>
+            </div>
+
+            <div class="info-card">
+                <span>⏰</span>
+                <h3 data-i18n="urgencyTitle">Urgency</h3>
+                <p data-i18n="urgencyDesc">Pressure to act immediately without verifying information.</p>
+            </div>
+
+            <div class="info-card">
+                <span>🔒</span>
+                <h3 data-i18n="secrecyTitle">Secrecy</h3>
+                <p data-i18n="secrecyDesc">Instructions to avoid contacting family or other people.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <div class="checker-warning">
+        <strong data-i18n="important">Important:</strong>
+        <span data-i18n="checkerWarning">
+            This is a basic educational tool that identifies selected
+            suspicious phrases. It cannot verify whether a message is
+            genuine or fraudulent. Always verify independently.
+            Your message is analysed in your browser and is not uploaded
+            by this tool.
+        </span>
+    </div>
+
+</main>
+
+<footer>
+    <h3>🛡️ CyberShield</h3>
+    <p data-i18n="footerTagline">Building awareness. Creating a safer digital world.</p>
+    <p data-i18n="footerProject">Mini Project | Cybersecurity Awareness Platform</p>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/check.js"></script>
+<script src="js/check-language.js"></script>
+
+</body>
+</html>
